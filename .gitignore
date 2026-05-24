@@ -1,0 +1,40 @@
+# 依赖
+node_modules/
+package-lock.json
+
+# 构建输出
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 日志
+*.log
+npm-debug.log*
+
+# 临时文件
+*.tmp
+*.temp
+
+# 敏感文件（部署后）
+*.env.local
+*.env.production
+
+# 备份文件
+*.bak
+*.backup
+
+# 压缩包（用户生成）
+*.zip
+!update.zip
+
+# 私有配置
+config/db.js
